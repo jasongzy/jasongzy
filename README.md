@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![Jason Guo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jasongzy&show_icons=true&theme=buefy&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Jason Guo's GitHub Stats](https://github-readme-stats.jasongzy.com/api?username=jasongzy&show_icons=true&theme=buefy&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
